@@ -1,0 +1,7 @@
+dispenser
+*.exe
+*.o
+dispenser_state.txt
+dispenser_state.txt.tmp
+transactions.csv
+.env
